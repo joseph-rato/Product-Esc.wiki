@@ -1,6 +1,8 @@
 Welcome to the Final-Project wiki!
 
-Product escape Live
+# Product escape 
+### [Live](live-version)
 
-[Schema](Schema)
-[Sample State](Sample-State)
+* [Schema](Schema)
+
+* [Sample State](Sample-State)
