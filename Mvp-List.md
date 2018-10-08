@@ -6,7 +6,7 @@
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (commenting liking & following)
 
-3. Products
+3. Products (days 4-5)
 * logged in users can become a maker(post products)
 * can connect to linked websites
 * can watch videos/click through images
@@ -14,18 +14,19 @@
 * can look at articles related to product
 * maybe this has a has many review relationship (not sure if review would be part of the product)
 
-4. Profile Page
+4. Profile Page (days 6)
 * header (username/headline/tag/etc)
 * have nav bar to available abilities for profile (likes/things followed/collections made/followers/following) shows index of these things
+* basically aggregate of all link tables and user info
 
-5. Product Discussion
+5. Product Discussion (days 7-8)
 * included at end of products
 * comment section responding to other comments
 * list of users involved 
 * able to reply update share direct message
 * each comment shows username @tag and job/maker title
 
-6. Search (Users or Products)
+6. Search (Users or Products) (days 9) 
 * able to search for username @tag or product name
 * search only by inputted letters 
 * drop down auto fill 
