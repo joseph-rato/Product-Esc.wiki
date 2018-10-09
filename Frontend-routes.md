@@ -25,7 +25,7 @@ These will render between Nav and Footer
 // each of these will take over rest of the page when navigated 
 //   to 
   * (./ = /user/:userId)
-    * `likeIndex` add `./upvotes' (if i get to it)
+    * `likeIndex` add `./upvotes` (if i get to it)
     * `collectionIndex` `./collections` (if I get to it)
     * `tagIndex` `./tags` (if I get to it)
     * `followsIndex` `./follows`  
