@@ -38,7 +38,7 @@ This is a website where founders can share first looks at their new products tha
 * Adequate and appropriate seeds to demonstrate the feature
 
 
-### 5. **Product Discussion** (_15/10/2018 - 16/10/2018: 2 days_)
+### 5. **Product Discussion** (CRUD) (_15/10/2018 - 16/10/2018: 2 days_)
 * has the full cycle of CRUD 
    * Create - can create a new comment saving it to the database (to make it persist)
    * Read - can read other comments from database on the related Product's show page (read persisted comments)
