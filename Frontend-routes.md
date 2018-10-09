@@ -2,32 +2,32 @@
 
 Our Components are Organized as follows: 
 
-* Root
-  * App
-    * Nav Bar
+* `Root`
+  * `App`
+    * `Nav_Bar`
     * (EVERYTHING ELSE)
-    * Footer
+    * `Footer`
 
 These will render between Nav and Footer
 
-* /
-  * productIndex
-    * productReview
-    * productIndexItem
-      * productDiscussion
-        * productDiscussionComment
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /user/:userId
+* `/`
+  * `productIndex`
+    * `productReview`
+    * `productIndexItem`
+      * `productDiscussion`
+        * `productDiscussionComment`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/user/:userId`
   * Header with profile info
 // each of these will take over rest of the page when navigated 
 //   to 
-  * likeIndex (if i get to it)
-  * collectionIndex (if I get to it)
-  * tagIndex (if I get to it)
-  * followsIndex
+  * `likeIndex` add `/user/:userId/updoots' (./ = /user/:userId) (if i get to it)
+  * `collectionIndex` `./collections` (if I get to it)
+  * `tagIndex` `./tags` (if I get to it)
+  * `followsIndex` `./follows`  
 
 
 
