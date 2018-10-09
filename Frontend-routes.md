@@ -24,10 +24,11 @@ These will render between Nav and Footer
   * Header with profile info
 // each of these will take over rest of the page when navigated 
 //   to 
-  * `likeIndex` add `/user/:userId/updoots' (./ = /user/:userId) (if i get to it)
-  * `collectionIndex` `./collections` (if I get to it)
-  * `tagIndex` `./tags` (if I get to it)
-  * `followsIndex` `./follows`  
+  * (./ = /user/:userId)
+    * `likeIndex` add `./upvotes' (if i get to it)
+    * `collectionIndex` `./collections` (if I get to it)
+    * `tagIndex` `./tags` (if I get to it)
+    * `followsIndex` `./follows`  
 
 
 
