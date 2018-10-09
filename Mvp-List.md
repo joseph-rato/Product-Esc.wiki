@@ -54,7 +54,7 @@ This is a website where founders can share first looks at their new products tha
 * Adequate and appropriate seeds to demonstrate the feature
 
 
-### 6. **Search** (_17/10/2018: days 9_)
+### 6. **Search** (_17/10/2018: 1 day_)
  
 * able to search for username @tag or product name
 * search only by inputted letters 
@@ -67,7 +67,7 @@ This is a website where founders can share first looks at their new products tha
 * Adequate and appropriate seeds to demonstrate the feature
 
 
-### 7. **CSS Styling** (_18/10/2018 - 19/10/2018: days 9-10_) 
+### 7. **CSS Styling** (_18/10/2018 - 19/10/2018: 2 days_) 
 * additional changes to css not already made to make it look pixel perfect 
 * correctly adding seed data so products and users look fully fleshed out
 
@@ -90,4 +90,4 @@ This is a website where founders can share first looks at their new products tha
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 10. **Production README** ( _19/10/2018: day 1_ )
+### 10. **Production README** ( _19/10/2018: 1 day_ )
