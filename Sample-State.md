@@ -8,7 +8,6 @@
         username: justdoit,
         website: somethinstomgh.com,
         avatar/picture: someurl.com,
-        session_token: justda;dssadfasdoit,
         created_at: 5:55,
         updated_at: 5:56
       },
@@ -17,8 +16,7 @@
         email: "justsdfdoit@gmail.com",
         username: asjustdoit,
         website: somefsthinstomgh.com,
-        avatar/picture: someurlthad.com,
-        session_token: justda;dsssdadfasdoit,
+        avatar: someurlthad.com,
         created_at: 4:55,
         updated_at: 5:56
       },
@@ -27,13 +25,12 @@
         email: "justdoitnotnow@gmail.com",
         username: justdoitnotnow,
         website: sometsdhinstomgh.com,
-        avatar/picture: someurlthatsnew.com,
-        session_token: justda;adssadfasdasdoit,
+        avatar: someurlthatsnew.com,
         created_at: 7:55,
         updated_at: 8:56
       }
     },
-    product discussion: {
+    productDiscussion: {
       1: {
         id: 1,
         user_id: 1,
@@ -63,7 +60,7 @@
       2: {
         id: 2,
         maker: 3,
-        productname: sleeping,
+        productName: sleeping,
         website: sleeping.com,
         social: [facebook.com, instagram.com, linkedin.com, angel list.com, crunchbase.com]
         photos: somothereurl.com,
@@ -71,7 +68,7 @@
         description: 'some fat body of text that means nothing',
         around the web: times.com, buzzfeed.com, linkedin.com
   },
-    Reviews: {
+    reviews: {
       1: {
         id: 1,
         rating: 0,
@@ -97,7 +94,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    reivew: ["can't use a product for that long"],
+    review: ["can't use a product for that long"],
   },
   session: { currentUserId: 25 }
 }
