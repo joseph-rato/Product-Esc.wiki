@@ -6,12 +6,14 @@
 | `email`      | string      |  not null, unique  |
 | `username` | string     |    not null, unique  |
 | `website` | string      |    not null  |
-| `session_token` | string      |    not null |
+| `password_digest` | string      |    not null |
+| `session_token` | string      |    not null, unique |
 | `created_at` | datetime      |    datetime |
 | `updated_at` | datetime      |    datetime |
 
-* add index on `username`
-* add index on `email`
+* add index on `username, unique: true`
+* add index on `email, unique: true`
+* add index on `session_token unique: true`
 
 ## Products
 | columns        | datatype           | details  |
@@ -29,7 +31,7 @@
 | `updated_at` | datetime      |    not null |
 
 * add index `maker` 
-* add index `product name` 
+* add index `product name unique: true` 
 * `maker_id` references user
 
 
