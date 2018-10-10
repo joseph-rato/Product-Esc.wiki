@@ -17,9 +17,9 @@ These will render between Nav and Footer
       * `productDiscussion`
         * `productDiscussionComment`
 * `/login`
-  * `SessionForm`
+  * `sessionForm`
 * `/signup`
-  * `SessionForm`
+  * `sessionForm`
 * `/user/:userId`
   * Header with profile info
 // each of these will take over rest of the page when navigated 
