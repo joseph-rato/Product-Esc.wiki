@@ -26,7 +26,7 @@ This is a website where founders can share first looks at their new products tha
 
 ### 4. **Profile Page** (_14/10/2018: 1 day_)
 * header (username/headline/tag/etc)
-* have nav bar to available abilities for profile (likes/things followed/collections made/followers/following) shows index of these things
+* have nav bar to available abilities for profile
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
