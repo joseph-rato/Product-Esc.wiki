@@ -2,19 +2,19 @@
 
 # HTML
 
-* `GET` `/` StacticPagesController#root -where the backend and frontend connect
+* `GET` `/` StacticPagesController#root
 
 # API ENDPOINTS
 
 ## Users
 
-* `GET` `/api/users` - returns the user in search feature and all of users corresponding actions on the website
-* `POST` `/api/users` - sign up  -creation of user 
+* `GET` `/api/users` - returns the user in Search feature and all of users corresponding actions on the website
+* `POST` `/api/users` - sign up  
 
 ## session
 
-* `POST` `/api/session` - logging  or creation of a current session
-* `DELETE` `/api/session` -logout or destroying current session
+* `POST` `/api/session` - logging in
+* `DELETE` `/api/session` -logout
 
 ## Products
 
@@ -24,7 +24,6 @@
 * `PATCH` `/api/products/:id` -updating of a product
 
 ## Product Discussions (comments)
- _pretty sure i want to nest these under products_
 
 * `GET` `/api/products_discussion/:id` -Read one comment discussion
 * `POST` `/api/products_discussion` -Create a comment
@@ -39,9 +38,8 @@
 * `PATCH` `/api/users/:id` -update one user
 * `DELETE` `/api/users/:id` -delete one user
 
-## Search ? 
+## Search  
 
 * INDEX /api/searchIndex?:queryString
-not really sure how this works would love to talk about it
 
 ## Collections
