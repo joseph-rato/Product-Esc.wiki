@@ -57,8 +57,8 @@
 * `has_many` `:responses` -has many responses sometimes
 * `belongs_to` `:product`  - has one product (belongs to one product discussion)
 * `belongs_to` `:user`  - has one author
-* `belongs_to` `:comment` - can belong to a comment if it's not the first comment
-* `has_many` `comments` - has many comments if there are many of them
+* `belongs_to` `:productDiscussion` - can belong to a comment if it's not the first comment
+* `has_many` `:productDiscussions` - has many comments if there are many of them
 
 ## Reviews
 
