@@ -18,7 +18,7 @@ This is a website where founders can share first looks at their new products tha
 ### 3. **Products** (_12/10/2018 - 13/10/2018: 2 days_)
 
 * logged in users can become a maker(post products)
-* can connect to linked websites, watch videos/click through images, read description, look up related articles to product
+* can connect to additional resources to look up more info
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
