@@ -1,4 +1,4 @@
-## Users
+## `Users`
 
 | columns        | details           | data type  |
 | ------------- |:-------------:| -----:|
@@ -16,7 +16,7 @@
 * add index on `session_token unique: true`
 * add index on `password_digest`
 
-## Products
+## `Products`
 | columns        | datatype           | details  |
 | ------------- |-------------| ---------|
 | `id`      | integer | not null, primary key |
@@ -36,7 +36,7 @@
 * `maker_id` references user
 
 
-## product_discussion
+## `Product_Discussion`
 
 | columns       | datatype     | datatype   |
 | ------------- |--------------| -----------|
@@ -55,7 +55,7 @@
 * `user_id` references `users`
 * `body_id` references `product_discussion`
 
-## Reviews
+## `Reviews`
 
 | columns        | details     | datatype                 |
 | -------------- |-----------  | -------------------------|
