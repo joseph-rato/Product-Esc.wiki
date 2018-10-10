@@ -14,6 +14,7 @@
 * add index on `username, unique: true`
 * add index on `email, unique: true`
 * add index on `session_token unique: true`
+* add index on `password_digest`
 
 ## Products
 | columns        | datatype           | details  |
