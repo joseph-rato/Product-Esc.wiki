@@ -38,8 +38,6 @@ This is a website where founders can share first looks at their new products tha
    * Read - can read other comments from database on the related Product's show page (read persisted comments)
    * Update - can update comments on related Product's show page then save it to database (to have it persist)
    * Delete - can delete comments on related Product's show page and from database
-* included at end of products, has username, @tag and job/maker title
-* can respond to other comments, can comment on products, can edit
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
