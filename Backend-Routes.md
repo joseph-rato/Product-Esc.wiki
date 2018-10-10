@@ -40,6 +40,6 @@
 
 ## Search  
 
-* INDEX /api/searchIndex?:queryString
+* `INDEX` `/api/searchIndex?:queryString` -search for data in user and product
 
 ## Collections
