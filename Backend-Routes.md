@@ -24,6 +24,7 @@
 * `PATCH` `/api/products/:id` -updating of a product
 
 ## Product Discussions (comments)
+### _pretty sure i want to nest these under products_
 
 * `GET` `/api/products_discussion/:id` -Read one comment discussion
 * `POST` `/api/products_discussion` -Create a comment
