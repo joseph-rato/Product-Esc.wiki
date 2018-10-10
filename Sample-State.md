@@ -42,7 +42,7 @@
     product: {
       1: {
         id: 1,
-        makerId: 1,
+        userId: 1,
         productName: flying,
         website: flying.com,
         social: [facebook.com, instagram.com, linkedin.com, angel list.com, crunchbase]
@@ -53,7 +53,7 @@
       },
       2: {
         id: 2,
-        maker: 3,
+        userId: 3,
         productName: sleeping,
         website: sleeping.com,
         social: 'facebook.com', 'instagram.com', 'linkedin.com', 'angel list.com', 'crunchbase.com'
