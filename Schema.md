@@ -63,7 +63,7 @@
 | `con`          |  string     |                          |
 | `product_id`   |  integer    |   not null, foreign key  |
 | `user_id`      |  integer    |   not null, foreign key  |
-| `time_used`    |  integer    |    foreign key           |
+| `time_used`    |  string    |              |
 | `created_at`   |    datetime | not null                 |
 | `updated_at`   |    datetime | not null                 |
 
