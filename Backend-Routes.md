@@ -2,7 +2,7 @@
 
 # HTML
 
-* `GET` `/` StacticPagesController#root
+* `GET` `/` `StacticPagesController#root`
 
 # API ENDPOINTS
 
