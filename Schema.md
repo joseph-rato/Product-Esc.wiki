@@ -19,7 +19,7 @@
 | columns        | datatype           | details  |
 | ------------- |-------------| ---------|
 | `id`      | integer | not null, primary key |
-| `maker_id`      | integer | not null, foreign key, indexed |
+| `user_id`      | integer | not null, foreign key, indexed |
 | `product_name`     | string      |  not null, unique  |
 | `website`     |    string   |  not null  |
 | `social` |    string   |    |
