@@ -25,7 +25,7 @@
 | `maker`      | integer | not null, foreign key |
 | `product name`     | string      |  not null  |
 | `website`     |    string   |  not null  |
-| `social` |    string   |    string |
+| `social` |    string   |    |
 | `photos`     | string      |  not null  |
 | `video`     | string      |  not null  |
 | `description`     | string      |  not null  |
