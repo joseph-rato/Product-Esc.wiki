@@ -2,34 +2,34 @@
 
 # HTML
 
-* `GET` `/` StacticPagesController#root
+* `GET` `/` StacticPagesController#root -where the backend and frontend connect
 
 # API ENDPOINTS
 
 ## Users
 
 * `GET` `/api/users` - returns the user in search feature and all of users corresponding actions on the website
-* `POST` `/api/users` - sign up
+* `POST` `/api/users` - sign up  -creation of user 
 
 ## session
 
-* `POST` `/api/session`
-* `DELETE` `/api/session`
+* `POST` `/api/session` - logging  or creation of a current session
+* `DELETE` `/api/session` -logout or destroying current session
 
 ## Products
 
-* `GET` `/api/products`
-* `GET` `/api/products/:id`
-* `POST` `/api/products`
-* `PATCH` `/api/products/:id`
+* `GET` `/api/products` - index for all products
+* `GET` `/api/products/:id` -show for a product
+* `POST` `/api/products` -creation of a product
+* `PATCH` `/api/products/:id` -updating of a product
 
 ## Product Discussions
 
-* `GET` `/api/productDiscussion`
-* `GET` `/api/productsDiscussion/:id`
-* `POST` `/api/productsDiscussion`
-* `PATCH` `/api/productsDiscussion/:id`
-* `DELETE` `/api/productsDiscussion/:id`
+* `GET` `/api/products_discussion`  - All routes (index of all items)
+* `GET` `/api/products_discussion/:id` -Read one comment discussion
+* `POST` `/api/products_discussion` -Create a comment
+* `PATCH` `/api/products_discussion/:id` -Update a comment
+* `DELETE` `/api/products_discussion/:id` -Delete a comment
 
 ## Profile
 
