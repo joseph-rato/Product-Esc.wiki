@@ -43,11 +43,11 @@
       1: {
         id: 1,
         userId: 1,
-        productName: flying,
-        website: flying.com,
-        social: [facebook.com, instagram.com, linkedin.com, angel list.com, crunchbase]
-        photos: someurl.com,
-        video: youtube.com/something,
+        productName: 'flying',
+        website: 'flying.com',
+        social: 'facebook.com', 'instagram.com', 'linkedin.com', 'angellist.com', 'crunchbase.com']
+        photos: 'someurl.com',
+        video: 'youtube.com/something',
         description: 'some fat body of text that means nothing',
         around the web: times.com, buzzfeed.com, linkedin.com 
       },
@@ -77,8 +77,8 @@
         id: 2,
         rating: -1,
         comment: 'wow this is a terrible product i thought i would die',
-        pro: not actually dead,
-        con: not actually sleeping or dead,
+        pro: 'not actually dead',
+        con: 'not actually sleeping or dead',
         productId: 2,
         userId: 3,
         time_used: '8 hours',
