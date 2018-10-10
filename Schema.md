@@ -3,22 +3,22 @@
 | columns        | details           | data type  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
-| `email`      | string      |  not null  |
-| `username` | string     |    not null  |
+| `email`      | string      |  not null, unique  |
+| `username` | string     |    not null, unique  |
 | `website` | string      |    not null  |
 | `session_token` | string      |    not null |
 | `created_at` | datetime      |    datetime |
 | `updated_at` | datetime      |    datetime |
 
-* add index on `username unique: true`
-* add index on `email unique: true`
+* add index on `username`
+* add index on `email`
 
 ## Products
 | columns        | datatype           | details  |
 | ------------- |-------------| ---------|
 | `id`      | integer | not null, primary key |
 | `maker_id`      | integer | not null, foreign key |
-| `product_name`     | string      |  not null  |
+| `product_name`     | string      |  not null, unique  |
 | `website`     |    string   |  not null  |
 | `social` |    string   |    |
 | `photos`     | string      |  not null  |
@@ -28,9 +28,8 @@
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
 
-* add index `maker` -foreign key to user
-* add index `product name unique: true` -uniquely named products
-* `belongs_to` `:maker` -one founder/poster
+* add index `maker` 
+* add index `product name` 
 * `maker_id` references user
 
 
@@ -46,11 +45,9 @@
 | `created_at` |  datetime     |    not null |
 | `updated_at` | datetime     |    not null |
 
-* add `index user_id` -foreign key to a user who made the "comment"
-* add `product_id` -foreign key to a product
-* add `comment_id` -foreign key to another comment if it's a comment responding to another comment
-
-* `belongs_to` `:product`  - has one product (belongs to one product discussion)
+* add index `user_id` 
+* add index `product_id`
+* add index `comment_id`
 * `product_id` references product
 * `user_id` references `users`
 * `body_id` references `product_discussion`
@@ -70,8 +67,8 @@
 | `created_at`   |    datetime | not null                 |
 | `updated_at`   |    datetime | not null                 |
 
-* add `index product_id`
-* add `user_id`
+* add index `index product_id`
+* add index `user_id`
 * `user_id` references `users`
 * `product_id` references `product`
 
