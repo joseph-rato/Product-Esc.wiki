@@ -27,7 +27,7 @@
 | `website`     |    string   |  not null  |
 | `social` |    string   |    |
 | `photos`     | string      |  not null  |
-| `video`     | string      |  not null  |
+| `video`     | string      |   |
 | `description`     | string      |  not null  |
 | `around_the_web`     | string      |    |
 | `created_at` | datetime      |    not null |
