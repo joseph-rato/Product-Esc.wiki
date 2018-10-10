@@ -16,7 +16,7 @@
         email: "justsdfdoit@gmail.com",
         username: 'asjustdoit',
         website: 'somefsthinstomgh.com',
-        avatar: ;someurlthad.com',
+        avatar: 'someurlthad.com',
         created_at: 4:55,
         updated_at: 5:56
       },
