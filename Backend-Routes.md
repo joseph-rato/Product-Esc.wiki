@@ -25,7 +25,6 @@
 
 ## Product Discussions (comments)
 
-* `GET` `/api/products_discussion`  - All routes (index of all items)
 * `GET` `/api/products_discussion/:id` -Read one comment discussion
 * `POST` `/api/products_discussion` -Create a comment
 * `PATCH` `/api/products_discussion/:id` -Update a comment
