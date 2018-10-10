@@ -1,6 +1,6 @@
 ## `Users`
 
-| columns        | details           | data type  |
+| columns        | data type           | details  |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key |
 | `email`      | string      |  not null, unique  |
@@ -38,7 +38,7 @@
 
 ## `Product_Discussion`
 
-| columns       | datatype     | datatype   |
+| columns       | datatype     | details   |
 | ------------- |--------------| -----------|
 | `id`          | integer      | not null, primary key|
 | `user_id`      | integer | not null, foreign key|
@@ -57,7 +57,7 @@
 
 ## `Reviews`
 
-| columns        | details     | datatype                 |
+| columns        | data type     | details                 |
 | -------------- |-----------  | -------------------------|
 | `id`           | integer     |  not null, primary key   |
 | `rating`       |  not null   | integer                  |
