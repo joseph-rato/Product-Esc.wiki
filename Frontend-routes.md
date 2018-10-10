@@ -4,7 +4,7 @@ Our Components are Organized as follows:
 
 * `Root`
   * `App`
-    * `Nav_Bar`
+    * `navBar`
     * (EVERYTHING ELSE)
     * `Footer`
 
@@ -12,7 +12,7 @@ These will render between Nav and Footer
 
 * `/`
   * `productIndex`
-* `/product'
+* `/product`
     * `productReview`
     * `productIndexItem`
       * `productDiscussion`
@@ -26,9 +26,9 @@ These will render between Nav and Footer
 // each of these will take over rest of the page when navigated 
 //   to 
   * (./ = /user/:userId)
-    * `likeIndex` add `./upvotes` (if i get to it)
-    * `collectionIndex` `./collections` (if I get to it)
-    * `tagIndex` `./tags` (if I get to it)
+    * `likeIndex` add `./upvotes` 
+    * `collectionIndex` `./collections` 
+    * `tagIndex` `./tags` 
     * `followsIndex` `./follows`  
 
 
