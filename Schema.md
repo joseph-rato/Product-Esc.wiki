@@ -12,18 +12,13 @@
 
 * add index on `username unique: true`
 * add index on `email unique: true`
-* `has_many` `:products` - can have many products released
-* `has_many` `:reviews` - can have many reviews written
-* `has_many` `:follows` - can have many follows (this table has not been written yet will do if extra time)
-* `has_many` `:likes` - can have many likes (this table has not been written yet will do if extra time)
-* `has_many` `:comments` - essentially the product_discussion section of a review
 
 ## Products
 | columns        | datatype           | details  |
 | ------------- |-------------| ---------|
 | `id`      | integer | not null, primary key |
-| `maker`      | integer | not null, foreign key |
-| `product name`     | string      |  not null  |
+| `maker_id`      | integer | not null, foreign key |
+| `product_name`     | string      |  not null  |
 | `website`     |    string   |  not null  |
 | `social` |    string   |    |
 | `photos`     | string      |  not null  |
@@ -36,10 +31,10 @@
 * add index `maker` -foreign key to user
 * add index `product name unique: true` -uniquely named products
 * `belongs_to` `:maker` -one founder/poster
-* `has_many` `:reviews` - can have many reviews of its product
-* `has_many` `:comments` - one product discussion section but many comments within it
+* `maker_id` references user
 
-## Product Discussion
+
+## product_discussion
 
 | columns       | datatype     | datatype   |
 | ------------- |--------------| -----------|
@@ -54,11 +49,11 @@
 * add `index user_id` -foreign key to a user who made the "comment"
 * add `product_id` -foreign key to a product
 * add `comment_id` -foreign key to another comment if it's a comment responding to another comment
-* `has_many` `:responses` -has many responses sometimes
+
 * `belongs_to` `:product`  - has one product (belongs to one product discussion)
-* `belongs_to` `:user`  - has one author
-* `belongs_to` `:productDiscussion` - can belong to a comment if it's not the first comment
-* `has_many` `:productDiscussions` - has many comments if there are many of them
+* `product_id` references product
+* `user_id` references `users`
+* `body_id` references `product_discussion`
 
 ## Reviews
 
@@ -77,5 +72,6 @@
 
 * add `index product_id`
 * add `user_id`
-* `belongs_to` `:user` - has one author
-* `belongs_to` `:product` - is reviewing one product
+* `user_id` references `users`
+* `product_id` references `product`
+
