@@ -23,9 +23,8 @@ These will render between Nav and Footer
   * `sessionForm`
 * `/user/:userId`
   * Header with profile info
-// each of these will take over rest of the page when navigated 
-//   to 
-  * (./ = /user/:userId)
+// each of these will take over rest of the page when navigated to 
+  * (`./` = `/user/:userId`)
     * `likeIndex` add `./upvotes` 
     * `collectionIndex` `./collections` 
     * `tagIndex` `./tags` 
