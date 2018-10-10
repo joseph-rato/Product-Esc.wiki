@@ -2,13 +2,13 @@
 
 | columns        | details           | data type  |
 | ------------- |:-------------:| -----:|
-| `id`      | not null, primary key| integer |
-| `email`      | not null      |   string |
-| `username` | not null      |    string |
-| `website` | not null      |    string |
-| `session_token` | not null      |    string |
-| `created_at` | not null      |    datetime |
-| `updated_at` | not null      |    datetime |
+| `id`      | integer | not null, primary key |
+| `email`      | string      |  not null  |
+| `username` | string     |    not null  |
+| `website` | string      |    not null  |
+| `session_token` | string      |    not null |
+| `created_at` | datetime      |    datetime |
+| `updated_at` | datetime      |    datetime |
 
 * add index on `username unique: true`
 * add index on `email unique: true`
@@ -19,19 +19,19 @@
 * `has_many` `:comments` - essentially the product_discussion section of a review
 
 ## Products
-| columns        | details           | datatype  |
-| ------------- |:-------------:| -----:|
-| `id`      | not null, primary key | integer|
-| `maker`      | not null, foreign key | integer|
-| `product name`     | not null      |  string  |
-| `website`     | not null      |  string  |
-| `social` |       |    string |
-| `photos`     | not null      |  string  |
-| `video`     | not null      |  string  |
-| `description`     | not null      |  string  |
-| `around_the_web`     | not null      |  string  |
-| `created_at` | not null      |    datetime |
-| `updated_at` | not null      |    datetime |
+| columns        | datatype           | details  |
+| ------------- |-------------| ---------|
+| `id`      | integer | not null, primary key |
+| `maker`      | integer | not null, foreign key |
+| `product name`     | string      |  not null  |
+| `website`     |    string   |  not null  |
+| `social` |    string   |    string |
+| `photos`     | string      |  not null  |
+| `video`     | string      |  not null  |
+| `description`     | string      |  not null  |
+| `around_the_web`     | string      |    |
+| `created_at` | datetime      |    not null |
+| `updated_at` | datetime      |    not null |
 
 * add index `maker` -foreign key to user
 * add index `product name unique: true` -uniquely named products
@@ -41,15 +41,15 @@
 
 ## Product Discussion
 
-| columns        | details           | datatype  |
-| ------------- |:-------------:| -----:|
-| `id`      | not null, primary key | integer|
-| `user_id`      | not null, foreign key | integer|
-| `product_id`     | not null, foreign key      |  integer  |
-| `comment`     |    not null   |    string |
-| `comment_id`     |    foreign key  |  integer  |
-| `created_at` | not null      |    datetime |
-| `updated_at` | not null      |    datetime |
+| columns       | datatype     | datatype   |
+| ------------- |--------------| -----------|
+| `id`          | integer      | not null, primary key|
+| `user_id`      | integer | not null, foreign key|
+| `product_id`     | integer      |  not null, foreign key  |
+| `comment`     |    string   |    not null |
+| `comment_id`     |    integer  |  foreign key  |
+| `created_at` |  datetime     |    not null |
+| `updated_at` | datetime     |    not null |
 
 * add `index user_id` -foreign key to a user who made the "comment"
 * add `product_id` -foreign key to a product
@@ -60,18 +60,18 @@
 
 ## Reviews
 
-| columns        | details           | datatype  |
-| ------------- |:-------------:| -----:|
-| `id`      | not null, primary key | integer|
-| `rating`      | not null | integer|
-| `comment`     | not null      |  string  |
-| `pro` |       |    string |
-| `con`    |      |  string  |
-| `product_id`    |   not null, foreign key  |  integer  |
-| `user_id`    |   not null, foreign key  |  integer  |
-| `time_used`    |    foreign key  |  integer  |
-| `created_at` | not null      |    datetime |
-| `updated_at` | not null      |    datetime |
+| columns        | details     | datatype                 |
+| -------------- |-----------  | -------------------------|
+| `id`           | integer     |  not null, primary key   |
+| `rating`       |  not null   | integer                  |
+| `comment`      |  string     |  not null                |
+| `pro`          |    string   |                          |
+| `con`          |  string     |                          |
+| `product_id`   |  integer    |   not null, foreign key  |
+| `user_id`      |  integer    |   not null, foreign key  |
+| `time_used`    |  integer    |    foreign key           |
+| `created_at`   |    datetime | not null                 |
+| `updated_at`   |    datetime | not null                 |
 
 * add `index product_id`
 * add `user_id`
