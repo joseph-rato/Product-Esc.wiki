@@ -31,7 +31,7 @@
 | `updated_at` | datetime      |    not null |
 
 * add index `product name unique: true` 
-* `maker_id` references user
+* `user_id` references user
 
 
 ## `Product_Discussion`
