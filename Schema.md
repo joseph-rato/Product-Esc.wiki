@@ -46,8 +46,8 @@
 | `id`          | integer      | not null, primary key|
 | `user_id`      | integer | not null, foreign key|
 | `product_id`     | integer      |  not null, foreign key  |
-| `comment`     |    string   |    not null |
-| `comment_id`     |    integer  |  foreign key  |
+| `body`     |    string   |    not null |
+| `body_id`     |    integer  |  foreign key  |
 | `created_at` |  datetime     |    not null |
 | `updated_at` | datetime     |    not null |
 
@@ -57,6 +57,8 @@
 * `has_many` `:responses` -has many responses sometimes
 * `belongs_to` `:product`  - has one product (belongs to one product discussion)
 * `belongs_to` `:user`  - has one author
+* `belongs_to` `:comment` - can belong to a comment if it's not the first comment
+* `has_many` `comments` - has many comments if there are many of them
 
 ## Reviews
 
