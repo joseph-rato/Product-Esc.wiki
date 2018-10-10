@@ -12,6 +12,7 @@ These will render between Nav and Footer
 
 * `/`
   * `productIndex`
+* `/product'
     * `productReview`
     * `productIndexItem`
       * `productDiscussion`
