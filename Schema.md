@@ -46,7 +46,7 @@
 | `created_at` |  datetime     |    not null |
 | `updated_at` | datetime     |    not null |
 
-* `product_id` references product
+* `product_id` references `product`
 * `user_id` references `users`
 * `body_id` references `product_discussion`
 
