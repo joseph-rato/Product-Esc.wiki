@@ -23,7 +23,7 @@
 * `POST` `/api/products` -creation of a product
 * `PATCH` `/api/products/:id` -updating of a product
 
-## Product Discussions
+## Product Discussions (comments)
 
 * `GET` `/api/products_discussion`  - All routes (index of all items)
 * `GET` `/api/products_discussion/:id` -Read one comment discussion
@@ -33,11 +33,11 @@
 
 ## Profile
 
-* `GET` `/api/users`
-* `GET` `/api/users/:id`
-* `POST` `/api/users`
-* `PATCH` `/api/users/:id`
-* `DELETE` `/api/users/:id`
+* `GET` `/api/users` -get all users
+* `GET` `/api/users/:id` -find one user
+* `POST` `/api/users`  -create a user
+* `PATCH` `/api/users/:id` -update one user
+* `DELETE` `/api/users/:id` -delete one user
 
 ## Search ? 
 
