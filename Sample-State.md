@@ -8,8 +8,6 @@
         username: 'justdoit',
         website: 'somethinstomgh.com',
         avatar: 'someurl.com',
-        created_at: 5:55,
-        updated_at: 5:56
       },
       2: {
         id: 2,
@@ -17,8 +15,6 @@
         username: 'asjustdoit',
         website: 'somefsthinstomgh.com',
         avatar: 'someurlthad.com',
-        created_at: 4:55,
-        updated_at: 5:56
       },
       3: {
         id: 3,
@@ -26,30 +22,28 @@
         username: 'justdoitnotnow',
         website: 'sometsdhinstomgh.com',
         avatar: 'someurlthatsnew.com',
-        created_at: 7:55,
-        updated_at: 8:56
       }
     },
     productDiscussion: {
       1: {
         id: 1,
-        user_id: 1,
-        product_id: 1,
-        comment_id: undefined,
+        userId: 1,
+        productId: 1,
+        commentId: undefined,
         comment: 'WOW SICK', 
       },
       2: {
         id: 2,
-        user_id: 1,
-        product_id: 2,
-        comment_id: 1,
+        userId: 1,
+        productId: 2,
+        commentId: 1,
         comment: 'not that sick', 
       },
     product: {
       1: {
         id: 1,
-        maker: 1,
-        productname: flying,
+        makerId: 1,
+        productName: flying,
         website: flying.com,
         social: [facebook.com, instagram.com, linkedin.com, angel list.com, crunchbase]
         photos: someurl.com,
@@ -75,8 +69,8 @@
         comment: 'wow this is a okay product',
         pro: 'feels legit',
         con: 'not actually flying',
-        product_id: 1,
-        user_id: 2,
+        productId: 1,
+        userId: 2,
         time_used: '4 months',
       },
       2: {
@@ -85,8 +79,8 @@
         comment: 'wow this is a terrible product i thought i would die',
         pro: not actually dead,
         con: not actually sleeping or dead,
-        product_id: 2,
-        user_id: 3,
+        productId: 2,
+        userId: 3,
         time_used: '8 hours',
       },
   ui: {
