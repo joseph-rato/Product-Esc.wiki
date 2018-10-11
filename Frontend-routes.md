@@ -22,6 +22,7 @@ These will render between Nav and Footer
 * `/signup`
   * `SessionForm`
 * `/user/:userId`
+  * `UserHeader`
   
   
 
