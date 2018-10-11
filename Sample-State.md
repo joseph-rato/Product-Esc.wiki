@@ -71,7 +71,7 @@
         con: 'not actually flying',
         productId: 1,
         userId: 2,
-        time_used: '4 months',
+        timeUsed: '4 months',
       },
       2: {
         id: 2,
@@ -81,7 +81,7 @@
         con: 'not actually sleeping or dead',
         productId: 2,
         userId: 3,
-        time_used: '8 hours',
+        timeUsed: '8 hours',
       },
   ui: {
     loading: true/false
