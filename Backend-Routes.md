@@ -40,6 +40,5 @@
 
 ## Search  
 
-* `INDEX` `/api/searchIndex?:queryString` -search for data in user and product
+* `GET` `/api/searchIndex/:queryString` -search for data in user and product
 
-## Collections
