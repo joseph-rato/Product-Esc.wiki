@@ -1,7 +1,7 @@
 Welcome to the Final-Project wiki!
 
 # Product escape 
-### [Live](live-version)
+### [Live](https://product-esc.herokuapp.com/)
 
 * [Schema](Schema)
 
