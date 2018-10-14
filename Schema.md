@@ -30,7 +30,7 @@
 | `created_at` | datetime      |    not null |
 | `updated_at` | datetime      |    not null |
 
-* add index `product name unique: true` 
+* add index `product_name unique: true` 
 * `user_id` references user
 
 
